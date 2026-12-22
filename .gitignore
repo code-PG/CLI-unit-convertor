@@ -1,0 +1,11 @@
+# Ignore all Word documents
+*.docx
+
+# Ignore other practice scripts
+CLI unit converter and trip planner.py
+Shopping_cart_project.py
+practice 1.py
+python_projects.py
+# Common Python junk files (good habit to keep)
+__pycache__/
+*.pyc
